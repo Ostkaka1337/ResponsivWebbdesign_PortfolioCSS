@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team Portfolio – GIK32J</title>
+  <meta name="description" content="Gemensam portfolio för vårt utvecklingsteam: medlemmar, projekt, kompetenser och kontakt.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Hoppa till huvudinnehåll</a>
+
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Huvudmeny">
+      <p class="site-nav__text" id="nav-heading">Team Larp</p>
+      <ul class="site-nav__list">
+        <li>
+          <a class="site-nav__link site-nav__link--active" href="index.html" aria-current="page">Startsida</a>
+        </li>
+        <li>
+          <a class="site-nav__link" href="projekt.html">Projekt</a>
+        </li>
+        <li>
+          <a class="site-nav__link" href="kontakt.html">Kontakt</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content" class="page-main">
+    <section class="hero-intro" aria-labelledby="page-title">
+      <span class="hero-intro__badge">GIK32J • CSS Portfolio</span>
+      <h1 id="page-title" class="hero-intro__title">Snygga hemsidor</h1>
+      <p class="hero-intro__summary">
+        En gemensam portfolio för vår grupp där vi med hjälp av HTML/CSS tekniker bygger hemsidor som faktiskt fungerar (galet att tänka sig).
+      </p>
+    </section>
+
+    <section class="team-section" aria-labelledby="team-title">
+      <div class="team-section__header">
+        <h2 id="team-title" class="team-section__title">Gruppmedlemmar</h2>
+        <p class="team-section__subtitle">Två utvecklare med gemensamt ansvar för spaghettin.</p>
+      </div>
+
+      <div class="card-grid">
+        <article class="member-card member-card--lead">
+          <img
+            class="member-card__photo"
+            src="images/member-1.jpg"
+            alt="Porträtt av medlem 1"
+            width="400"
+            height="400">
+          <div class="member-card__body">
+            <span class="member-card__tag">Team Member</span>
+            <h3 class="member-card__name">Namn 1</h3>
+            <p class="member-card__role">Larp.</p>
+          </div>
+        </article>
+
+        <article class="member-card">
+          <img
+            class="member-card__photo"
+            src="images/member-2.jpg"
+            alt="Porträtt av medlem 2"
+            width="400"
+            height="400">
+          <div class="member-card__body">
+            <span class="member-card__tag">Team Member</span>
+            <h3 class="member-card__name">Namn 2</h3>
+            <p class="member-card__role">Larp.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="skills-band" aria-labelledby="skills-title">
+      <div class="skills-band__content">
+        <h2 id="skills-title" class="skills-band__title">Kompetenser &amp; nästa steg</h2>
+        <p class="skills-band__text">
+          Existerar inte.
+        </p>
+      </div>
+      <div class="skills-band__actions">
+        <a class="action-link action-link--primary" href="projekt.html">Utforska projekt</a>
+        <a class="action-link action-link--secondary" href="kontakt.html">Kontakta oss</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="site-footer__credits">GIK32J – Skapad av Namn 1 och Namn 2</p>
+  </footer>
+</body>
+</html>
